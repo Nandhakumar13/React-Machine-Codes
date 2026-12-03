@@ -1,5 +1,7 @@
 .container{
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(var(--column), 1fr);
+    width: fit-content;
 }
 .cell{
     width: 40px;
