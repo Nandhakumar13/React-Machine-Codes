@@ -24,7 +24,7 @@ const TwoDimensionBox = () => {
 
   const cellHandler = (elem, rowindex,colIndex) => {
     console.log(elem, rowindex,colIndex, rows[rowindex][colIndex]);
-    let newRow = [...rows];
+    let newRow = rows.map((row)=>[...row]);
     if(elem !== 0){
         newRow[rowindex][colIndex]+=1;
     }else{
