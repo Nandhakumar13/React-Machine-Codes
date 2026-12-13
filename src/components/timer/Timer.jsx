@@ -34,15 +34,25 @@ const Timer = () => {
     setStatus("stop");
   };
 
+
+  const formatTime = (secs) =>{
+    let hour = Math.floor(secs/3600);
+    let remainingSeconds = secs % 3600;
+    let min = Math.floor(remainingSeconds / 60);
+    let sec = remainingSeconds % 60;
+
+    return `${String(hour).padStart(2,"0")}:${String(min).padStart(2,"0")}:${String(sec).padStart(2,"0")}`
+  }
+
   return (
     <div className="display-flex align-center justify-content-center full-height flex-column">
       <div>
         <h4>Timer component</h4>
-        <p>{timer}</p>
+        <p>{formatTime(timer)}</p>
       </div>
       <div className="display-flex  gap-8">
-        <button className="btn-01" onClick={() => startHandler()}>Start</button>
-        <button className="btn-01" onClick={() => pauseHandler()}>Pause</button>
+        <button className="btn-01" disabled={timerStaus === 'running'} onClick={() => startHandler()}>Start</button>
+        <button className="btn-01" disabled={timerStaus !== 'running' } onClick={() => pauseHandler()}>Pause</button>
         <button className="btn-01" onClick={() => stopHandler()}>Reset</button>
       </div>
     </div>
