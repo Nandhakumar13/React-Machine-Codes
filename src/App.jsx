@@ -3,7 +3,8 @@ import "./App.css";
 import DropDown from "./components/dropDown/DropDown";
 import { useTheme } from "./context/ThemeContext";
 import TwoDimensionBox from "./components/interview/TwoDimensionBox";
-import Timer from "./components/timer/Timer";
+// import Timer from "./components/timer/Timer";
+import SaveForm from "./components/SaveForm/SaveForm";
 
 function App() {
   return (
@@ -12,7 +13,10 @@ function App() {
 
 
       {/* timer component use ref */}
-      <Timer />
+      {/* <Timer /> */}
+
+      {/* save form - showing warning message before leaving the page with unsaved changes */}
+      <SaveForm />
     </div>
   )
 }
