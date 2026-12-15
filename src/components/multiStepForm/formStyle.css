@@ -5,8 +5,8 @@
   place-items: center;
 }
 
-.formBox{
-    height:240px;
+.formBox {
+  height: 240px;
 }
 
 .form-part {
@@ -20,11 +20,11 @@
   gap: 20px;
 }
 
-.formPage{
-    display: none;
+.formPage {
+  display: none;
 }
-.formPage.activeForm{
-    display: block;
+.formPage.activeForm {
+  display: block;
 }
 
 .btn-field {
@@ -32,11 +32,63 @@
   grid-template-columns: 0.1fr 1fr;
   gap: 12px;
 }
-.btn-field.hideBtns{
-    display: none;
-}
 
+.btn {
+  background-color: blue;
+  color: #fff;
+  outline: none;
+  border-radius: 4px;
+  border: none;
+  box-shadow: blue 0px 2px 12px;
+}
+.btn-field.hideBtns {
+  display: none;
+}
+.mg-y-15 {
+  margin: 15px 0;
+}
 .btn-sqr {
   width: 35px;
   height: 35px;
+}
+
+.rate-part {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.rate-card {
+  border-radius: 4px;
+  border: 1px solid blue;
+  color: blue;
+  padding: 4px;
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+.rate-card:hover {
+  background-color: blue;
+  color: #fff;
+}
+.rate-card.active-rate-card {
+  background-color: blue;
+  color: #fff;
+  box-shadow: #0000ff7d 0px 2px 12px;
+}
+
+.text-field {
+  width: 100%;
+  height: 180px;
+  margin: 10px 0;
+  padding: 10px;
+  outline:none;
+  border:1px solid #444;
 }
