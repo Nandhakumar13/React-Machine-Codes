@@ -1,0 +1,42 @@
+.formContainer {
+  width: 100%;
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+}
+
+.formBox{
+    height:240px;
+}
+
+.form-part {
+  width: 320px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formPage{
+    display: none;
+}
+.formPage.activeForm{
+    display: block;
+}
+
+.btn-field {
+  display: grid;
+  grid-template-columns: 0.1fr 1fr;
+  gap: 12px;
+}
+.btn-field.hideBtns{
+    display: none;
+}
+
+.btn-sqr {
+  width: 35px;
+  height: 35px;
+}
