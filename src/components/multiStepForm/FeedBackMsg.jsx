@@ -6,8 +6,10 @@ const FeedBackMsg = ({formState,formData,setFormData}) => {
     
 
     const changeHandler = (e)=>{
-        setFeedBackMessage(e.target.value);
-        setFormData((prev) => ({...formData, [feedBackMsg]:feedBackMsg}));
+        const val = e.target.value;
+        setFeedBackMessage( val);
+        setFormData((prev) => ({...prev, feedBackMsg: val}));
+        // console.log(formData)
     }
 
   return (

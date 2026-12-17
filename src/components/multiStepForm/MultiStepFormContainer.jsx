@@ -31,7 +31,7 @@ const MultiStepFormContainer = () => {
         <div className="formBox">
           <RatingPage formState={formState} formData={formData} setFormData={setFormData} />
           <FeedBackMsg formState={formState} formData={formData} setFormData={setFormData} />
-          <SuccessMsg formState={formState}   />
+          <SuccessMsg formState={formState}   formData={formData} />
         </div>
 
         <div className="mg-y-15">
